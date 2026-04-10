@@ -1,0 +1,166 @@
+{
+  "id": "odoo-dev-kanban",
+  "title": "Odoo Dev Kanban",
+  "subtitle": "Bộ dữ liệu mẫu cho dev Odoo: module, ORM, XML view, action server và báo cáo.",
+  "tabs": [
+    "status",
+    "tasks",
+    "due",
+    "extra",
+    "completed"
+  ],
+  "activeTab": "tasks",
+  "columns": [
+    {
+      "id": "backlog",
+      "title": "Backlog",
+      "color": "#6b7280",
+      "taskIds": [
+        "odoo-task-3"
+      ]
+    },
+    {
+      "id": "in-progress",
+      "title": "In Progress",
+      "color": "#5b4ee6",
+      "taskIds": [
+        "odoo-task-1",
+        "odoo-task-2",
+        "odoo-task-5"
+      ]
+    },
+    {
+      "id": "reviewed",
+      "title": "Code Review",
+      "color": "#f5a524",
+      "taskIds": []
+    },
+    {
+      "id": "blocked",
+      "title": "Blocked",
+      "color": "#f04444",
+      "taskIds": [
+        "odoo-task-4"
+      ]
+    },
+    {
+      "id": "completed",
+      "title": "Done",
+      "color": "#28c76f",
+      "taskIds": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "odoo-task-1",
+      "title": "Tạo module custom `odoo_dev_board`",
+      "description": "Khởi tạo scaffold module, manifest, security access, và cấu trúc thư mục chuẩn cho Odoo 17.",
+      "priority": "high",
+      "status": "in-progress",
+      "labels": [
+        "Module",
+        "Bootstrap"
+      ],
+      "assignees": [
+        {
+          "id": "dev-1",
+          "name": "Minh",
+          "avatarUrl": "https://i.pravatar.cc/100?img=12"
+        }
+      ],
+      "commentsCount": 6,
+      "attachmentsCount": 14,
+      "createdAt": "2026-04-10T08:00:00.000Z",
+      "updatedAt": "2026-04-10T04:28:40.507Z"
+    },
+    {
+      "id": "odoo-task-2",
+      "title": "Map ORM cho `sale.order` và `sale.order.line`",
+      "description": "Kiểm tra relation field, default values, và domain logic cho luồng bán hàng nội bộ.",
+      "priority": "high",
+      "status": "in-progress",
+      "labels": [
+        "ORM",
+        "Models"
+      ],
+      "assignees": [
+        {
+          "id": "dev-3",
+          "name": "Huy",
+          "avatarUrl": "https://i.pravatar.cc/100?img=42"
+        }
+      ],
+      "commentsCount": 9,
+      "attachmentsCount": 8,
+      "createdAt": "2026-04-10T08:05:00.000Z",
+      "updatedAt": "2026-04-10T04:32:37.703Z"
+    },
+    {
+      "id": "odoo-task-3",
+      "title": "Review XML form view cho `res.partner`",
+      "description": "Rà lại bố cục form, notebook, smart button, và inheritance để tránh conflict với module khác.",
+      "priority": "medium",
+      "status": "backlog",
+      "labels": [
+        "XML",
+        "View Review"
+      ],
+      "assignees": [
+        {
+          "id": "dev-4",
+          "name": "Mai",
+          "avatarUrl": "https://i.pravatar.cc/100?img=50"
+        }
+      ],
+      "commentsCount": 4,
+      "attachmentsCount": 11,
+      "createdAt": "2026-04-10T08:10:00.000Z",
+      "updatedAt": "2026-04-10T04:32:34.291Z"
+    },
+    {
+      "id": "odoo-task-4",
+      "title": "Sửa lỗi action server cho auto assign",
+      "description": "Action server đang fail khi gán user theo nhóm bán hàng; cần debug rule và quyền truy cập.",
+      "priority": "urgent",
+      "status": "blocked",
+      "labels": [
+        "Bug",
+        "Server Action"
+      ],
+      "assignees": [
+        {
+          "id": "dev-5",
+          "name": "Tùng",
+          "avatarUrl": "https://i.pravatar.cc/100?img=55"
+        }
+      ],
+      "commentsCount": 12,
+      "attachmentsCount": 6,
+      "createdAt": "2026-04-10T08:15:00.000Z",
+      "updatedAt": "2026-04-10T04:20:40.857Z"
+    },
+    {
+      "id": "odoo-task-5",
+      "title": "Chuẩn bị báo cáo doanh số theo tháng",
+      "description": "Thiết kế report QWeb hoặc spreadsheet action để team sales theo dõi KPI hàng tháng.",
+      "priority": "medium",
+      "status": "in-progress",
+      "labels": [
+        "Reporting",
+        "QWeb"
+      ],
+      "assignees": [
+        {
+          "id": "dev-6",
+          "name": "An",
+          "avatarUrl": "https://i.pravatar.cc/100?img=56"
+        }
+      ],
+      "commentsCount": 3,
+      "attachmentsCount": 9,
+      "createdAt": "2026-04-10T08:20:00.000Z",
+      "updatedAt": "2026-04-10T04:32:21.918Z"
+    }
+  ],
+  "updatedAt": "2026-04-10T04:32:37.703Z"
+}
